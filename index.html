@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumant | Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <a href="#home" class="logo">My Portfolio</a>
+
+    <nav class="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero fade show">
+      <div class="hero-copy">
+      <!--  <p class="hero-tag">Frontend Developer Portfolio</p>-->
+        <div class="welcome-wrap" aria-label="Welcome">
+          <span>W</span>
+          <span>E</span>
+          <span>L</span>
+          <span>C</span>
+          <span>O</span>
+          <span>M</span>
+          <span>E</span>
+        </div>
+        <h1>
+          Hi, I'm <span class="accent">Sumant</span>.
+          
+        </h1>
+        <p class="intro">
+          I’m a curious person who likes to explore new ideas and improve my skills every day.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="#projects" class="btn btn-secondary">See My Work</a>
+        </div>
+      
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/sumantyadav01" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="profile-card">
+          <img src="image.jpeg" alt="Portrait of Sumant">
+         
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section fade">
+      <p class="section-tag">About Me</p>
+      <h2>Creative, focused, and ready to build.</h2>
+      <div class="about-grid">
+        <article class="card">
+          <h3>Education</h3>
+          <p>Bachelor of Technology (B.Tech) in Computer Science & Engineering (Pursuing).
+          Gulzar Group of Institutes <br>(2024 – 2028).
+          Currently focused on learning programming and building practical skills.<br></p>
+        </article>
+        <article class="card">
+          <h3>Skills</h3>
+          <p>Skilled in HTML, CSS, and JavaScript with a focus on responsive design.
+             Also familiar with Python and basic problem-solving concepts.</p>
+        </article>
+        <article class="card">
+          <h3>Work Style</h3>
+          <p>I focus on continuous learning, staying consistent, and giving my best in every task.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section fade">
+      <p class="section-tag">Projects</p>
+      <h2>Selected work and practice builds.</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="project-no">01</span>
+          <h3>Calculator</h3>
+          <p>PyCalc is a basic calculator built in Python to perform simple calculations.
+
+          </p>
+        </article>
+        <article class="project-card">
+          <span class="project-no">02</span>
+          <h3>Game</h3>
+          <p>Snake Game is a simple game made using Python and the Pygame library. 
+            The snake eats food to grow, and the game ends on collision.</p>
+        </article>
+        <article class="project-card">
+          <span class="project-no">03</span>
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio website using HTML, CSS and JavaScript.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section fade">
+     <p class="section-tag">Contact Me</p>
+     
+        </div>
+
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+ <script src="index.js"></script>
+</body>
+</html>
